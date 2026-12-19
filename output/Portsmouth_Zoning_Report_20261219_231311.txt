@@ -1,0 +1,849 @@
+================================================================================
+PORTSMOUTH NH COMPREHENSIVE ZONING ANALYSIS REPORT
+================================================================================
+Generated: December 19, 2026 at 11:13:11 PM
+Based on: Portsmouth Zoning Ordinance (Amended through May 5, 2025)
+Source: https://files.portsmouthnh.gov/files/planning/ZoningOrd-250505+ADOPTED.pdf
+Total Properties Analyzed: 5,858
+Total Land Area: 6,474.55 acres
+Total Zones: 34
+
+================================================================================
+LAND DISTRIBUTION BY ZONE
+================================================================================
+
+SRB - Single Residence B
+  Area: 1,189.53 acres (18.4%)
+  Parcels: 2,510
+
+NRP - Natural Resource Protection
+  Area: 776.07 acres (12.0%)
+  Parcels: 55
+
+M - Municipal
+  Area: 718.3 acres (11.1%)
+  Parcels: 137
+
+I - Industrial
+  Area: 603.82 acres (9.3%)
+  Parcels: 71
+
+SRA - Single Residence A
+  Area: 590.87 acres (9.1%)
+  Parcels: 275
+
+R - Residential
+  Area: 492.24 acres (7.6%)
+  Parcels: 41
+
+G1 - General Business 1
+  Area: 481.29 acres (7.4%)
+  Parcels: 111
+
+OR - Office Research
+  Area: 333.4 acres (5.1%)
+  Parcels: 38
+
+GRA - General Residence A
+  Area: 231.7 acres (3.6%)
+  Parcels: 1,105
+
+GA/MH - Garden Apartment/Mobile Home Park
+  Area: 175.62 acres (2.7%)
+  Parcels: 20
+
+ABC - Arts & Business Corridor
+  Area: 111.25 acres (1.7%)
+  Parcels: 10
+
+GRB - General Residence B
+  Area: 111.09 acres (1.7%)
+  Parcels: 523
+
+GW - Gateway
+  Area: 104.08 acres (1.6%)
+  Parcels: 4
+
+WI - Waterfront Industrial
+  Area: 71.69 acres (1.1%)
+  Parcels: 6
+
+GB - General Business
+  Area: 64.7 acres (1.0%)
+  Parcels: 19
+
+G2 - General Business 2
+  Area: 53.68 acres (0.8%)
+  Parcels: 33
+
+CD4-W - Character District 4 Waterfront
+  Area: 47.16 acres (0.7%)
+  Parcels: 46
+
+W - Waterfront
+  Area: 35.12 acres (0.5%)
+  Parcels: 1
+
+MRO - Mixed Residential Office
+  Area: 34.59 acres (0.5%)
+  Parcels: 90
+
+GRC - General Residence C
+  Area: 33.39 acres (0.5%)
+  Parcels: 288
+
+TC - Town Center
+  Area: 29.87 acres (0.5%)
+  Parcels: 17
+
+GA - Garden Apartment
+  Area: 28.05 acres (0.4%)
+  Parcels: 1
+
+CD5 - Character District 5
+  Area: 22.63 acres (0.3%)
+  Parcels: 92
+
+CD4 - Character District 4
+  Area: 20.6 acres (0.3%)
+  Parcels: 124
+
+WB - Waterfront Business
+  Area: 19.12 acres (0.3%)
+  Parcels: 43
+
+B - Business
+  Area: 14.94 acres (0.2%)
+  Parcels: 18
+
+CD4-L1 - Character District 4 Level 1
+  Area: 13.3 acres (0.2%)
+  Parcels: 85
+
+O - Office
+  Area: 12.48 acres (0.2%)
+  Parcels: 2
+
+AI - Arts & Innovation
+  Area: 12.05 acres (0.2%)
+  Parcels: 2
+
+MRB - Mixed Residential Business
+  Area: 11.57 acres (0.2%)
+  Parcels: 25
+
+PI - Public Institutional
+  Area: 10.95 acres (0.2%)
+  Parcels: 1
+
+CD4-L2 - Character District 4 Level 2
+  Area: 9.91 acres (0.2%)
+  Parcels: 54
+
+Civic - Civic
+  Area: 7.41 acres (0.1%)
+  Parcels: 10
+
+E - Education
+  Area: 2.08 acres (0.0%)
+  Parcels: 1
+
+================================================================================
+ASSESSED VALUE BY ZONE (assessed value, not tax revenue)
+================================================================================
+
+SRB - Single Residence B
+  Total Value: $1,943,034,615
+  Assessed Value per Acre: $1,633,447/acre
+  Parcels: 2,510
+
+GRA - General Residence A
+  Total Value: $1,266,786,510
+  Assessed Value per Acre: $5,467,357/acre
+  Parcels: 1,105
+
+G1 - General Business 1
+  Total Value: $613,793,700
+  Assessed Value per Acre: $1,275,309/acre
+  Parcels: 111
+
+GRB - General Residence B
+  Total Value: $542,858,926
+  Assessed Value per Acre: $4,886,659/acre
+  Parcels: 523
+
+CD5 - Character District 5
+  Total Value: $474,244,612
+  Assessed Value per Acre: $20,956,457/acre
+  Parcels: 92
+
+M - Municipal
+  Total Value: $452,905,635
+  Assessed Value per Acre: $630,524/acre
+  Parcels: 137
+
+ABC - Arts & Business Corridor
+  Total Value: $382,503,183
+  Assessed Value per Acre: $3,438,231/acre
+  Parcels: 10
+
+SRA - Single Residence A
+  Total Value: $335,116,959
+  Assessed Value per Acre: $567,159/acre
+  Parcels: 275
+
+GRC - General Residence C
+  Total Value: $301,858,540
+  Assessed Value per Acre: $9,040,388/acre
+  Parcels: 288
+
+OR - Office Research
+  Total Value: $293,116,156
+  Assessed Value per Acre: $879,173/acre
+  Parcels: 38
+
+CD4 - Character District 4
+  Total Value: $283,337,528
+  Assessed Value per Acre: $13,754,249/acre
+  Parcels: 124
+
+I - Industrial
+  Total Value: $211,937,933
+  Assessed Value per Acre: $350,995/acre
+  Parcels: 71
+
+MRO - Mixed Residential Office
+  Total Value: $155,832,629
+  Assessed Value per Acre: $4,505,135/acre
+  Parcels: 90
+
+CD4-W - Character District 4 Waterfront
+  Total Value: $146,738,490
+  Assessed Value per Acre: $3,111,503/acre
+  Parcels: 46
+
+GA/MH - Garden Apartment/Mobile Home Park
+  Total Value: $144,404,344
+  Assessed Value per Acre: $822,255/acre
+  Parcels: 20
+
+────────────────────────────────────────────────────────────────────────────────
+HIGHEST ASSESSED VALUE PER ACRE
+────────────────────────────────────────────────────────────────────────────────
+Zone: CD5
+Assessed Value per Acre: $20,956,457
+
+================================================================================
+ZONING NONCONFORMITY ANALYSIS (nonconforming is not illegal; most predate current rules)
+================================================================================
+Total Nonconformities Found: 3,341
+Total Nonconforming Parcels: 3,238
+
+NOTE: This analysis uses zoning requirements from the official
+Portsmouth Zoning Ordinance (May 5, 2025 amendments).
+
+
+AI - Arts & Innovation
+  Total Parcels: 2
+  Nonconforming Parcels: 2
+  Nonconformity Rate: 100.0%
+
+  Nonconformity Types:
+    - incompatible_use: 2
+
+  Examples (first 5):
+    0309-0005-0000
+      • [critical] Land use 'industrial' not allowed in Arts & Innovation zone
+    0309-0001-0000
+      • [critical] Land use 'industrial' not allowed in Arts & Innovation zone
+
+W - Waterfront
+  Total Parcels: 1
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 100.0%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0211-0001-0000
+      • [critical] Land use 'industrial' not allowed in Waterfront zone
+
+PI - Public Institutional
+  Total Parcels: 1
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 100.0%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0308-0001-0000
+      • [critical] Land use 'industrial' not allowed in Public Institutional zone
+
+WB - Waterfront Business
+  Total Parcels: 43
+  Nonconforming Parcels: 36
+  Nonconformity Rate: 83.7%
+
+  Nonconformity Types:
+    - undersized_lot: 32
+    - incompatible_use: 23
+
+  Examples (first 5):
+    0102-0026-0000
+      • [major] Lot size 871 sqft is below minimum 20000 sqft
+      • [critical] Land use 'mixed_use' not allowed in Waterfront Business zone
+    0223-0034-0000
+      • [major] Lot size 14810 sqft is below minimum 20000 sqft
+    0101-0001-0000
+      • [major] Lot size 6534 sqft is below minimum 20000 sqft
+    0102-0040-0000
+      • [major] Lot size 4356 sqft is below minimum 20000 sqft
+      • [critical] Single family (waterfront) (1+ units) is prohibited in Waterfront Business (Table 10.440)
+    0102-0030-0000
+      • [major] Lot size 3049 sqft is below minimum 20000 sqft
+      • [critical] Single family (waterfront) (1+ units) is prohibited in Waterfront Business (Table 10.440)
+    ... and 31 more nonconforming parcels
+
+OR - Office Research
+  Total Parcels: 38
+  Nonconforming Parcels: 29
+  Nonconformity Rate: 76.3%
+
+  Nonconformity Types:
+    - incompatible_use: 27
+    - undersized_lot: 9
+
+  Examples (first 5):
+    0216-0001-0010
+      • [critical] Land use 'commercial' not allowed in Office Research zone
+    0216-0001-0009
+      • [critical] Land use 'commercial' not allowed in Office Research zone
+    0215-0001-0000
+      • [major] Lot size 52708 sqft is below minimum 130680 sqft
+      • [critical] Land use 'commercial' not allowed in Office Research zone
+    0215-0009-0000
+      • [critical] Manufactured housing park (2+ units) is prohibited in Office Research (Table 10.440)
+    0216-0001-0001
+      • [critical] Land use 'industrial' not allowed in Office Research zone
+    ... and 24 more nonconforming parcels
+
+GA/MH - Garden Apartment/Mobile Home Park
+  Total Parcels: 20
+  Nonconforming Parcels: 15
+  Nonconformity Rate: 75.0%
+
+  Nonconformity Types:
+    - undersized_lot: 14
+    - incompatible_use: 2
+
+  Examples (first 5):
+    0291-0001-0001
+      • [critical] Land use 'commercial' not allowed in Garden Apartment/Mobile Home Park zone
+    0286-0008-0000
+      • [major] Lot size 15682 sqft is below minimum 217800 sqft
+    0286-0004-0000
+      • [major] Lot size 15682 sqft is below minimum 217800 sqft
+    0286-0014-0000
+      • [major] Lot size 20909 sqft is below minimum 217800 sqft
+    0286-0005-0000
+      • [major] Lot size 15246 sqft is below minimum 217800 sqft
+    ... and 10 more nonconforming parcels
+
+GRB - General Residence B
+  Total Parcels: 523
+  Nonconforming Parcels: 357
+  Nonconformity Rate: 68.3%
+
+  Nonconformity Types:
+    - undersized_lot: 348
+    - incompatible_use: 9
+
+  Examples (first 5):
+    0213-0002-1500
+      • [critical] Apartments, more than 8 units (9+ units) is prohibited in General Residence B (Table 10.440)
+    0103-0091-0000
+      • [major] Lot size 2614 sqft is below minimum 5000 sqft
+    0103-0098-0000
+      • [major] Lot size 1742 sqft is below minimum 5000 sqft
+    0102-0068-0000
+      • [major] Lot size 1742 sqft is below minimum 5000 sqft
+    0109-0012-0000
+      • [major] Lot size 1742 sqft is below minimum 5000 sqft
+    ... and 352 more nonconforming parcels
+
+SRB - Single Residence B
+  Total Parcels: 2,510
+  Nonconforming Parcels: 1,679
+  Nonconformity Rate: 66.9%
+
+  Nonconformity Types:
+    - undersized_lot: 1,641
+    - incompatible_use: 90
+
+  Examples (first 5):
+    0292-0135-0000
+      • [major] Lot size 7405 sqft is below minimum 15000 sqft
+    0292-0109-0000
+      • [major] Lot size 10890 sqft is below minimum 15000 sqft
+    0292-0106-0000
+      • [major] Lot size 8712 sqft is below minimum 15000 sqft
+    0292-0213-0000
+      • [major] Lot size 8276 sqft is below minimum 15000 sqft
+    0292-0214-0000
+      • [major] Lot size 8712 sqft is below minimum 15000 sqft
+    ... and 1674 more nonconforming parcels
+
+MRO - Mixed Residential Office
+  Total Parcels: 90
+  Nonconforming Parcels: 60
+  Nonconformity Rate: 66.7%
+
+  Nonconformity Types:
+    - undersized_lot: 51
+    - incompatible_use: 11
+
+  Examples (first 5):
+    0135-0046-0000
+      • [major] Lot size 1742 sqft is below minimum 7500 sqft
+    0135-0041-0000
+      • [major] Lot size 3920 sqft is below minimum 7500 sqft
+    0135-0042-0000
+      • [major] Lot size 6098 sqft is below minimum 7500 sqft
+    0135-0071-0000
+      • [major] Lot size 3920 sqft is below minimum 7500 sqft
+    0136-0014-0000
+      • [major] Lot size 1307 sqft is below minimum 7500 sqft
+    ... and 55 more nonconforming parcels
+
+GRA - General Residence A
+  Total Parcels: 1,105
+  Nonconforming Parcels: 622
+  Nonconformity Rate: 56.3%
+
+  Nonconformity Types:
+    - undersized_lot: 612
+    - incompatible_use: 11
+
+  Examples (first 5):
+    0162-0045-0000
+      • [major] Lot size 3920 sqft is below minimum 7500 sqft
+    0162-0030-0000
+      • [major] Lot size 3920 sqft is below minimum 7500 sqft
+    0112-0039-0000
+      • [major] Lot size 5227 sqft is below minimum 7500 sqft
+    0112-0041-0000
+      • [major] Lot size 5663 sqft is below minimum 7500 sqft
+    0130-0016-0000
+      • [major] Lot size 3049 sqft is below minimum 7500 sqft
+    ... and 617 more nonconforming parcels
+
+B - Business
+  Total Parcels: 18
+  Nonconforming Parcels: 10
+  Nonconformity Rate: 55.6%
+
+  Nonconformity Types:
+    - undersized_lot: 8
+    - incompatible_use: 4
+
+  Examples (first 5):
+    0142-0038-0000
+      • [major] Lot size 15246 sqft is below minimum 20000 sqft
+    0142-0017-000A
+      • [major] Lot size 11761 sqft is below minimum 20000 sqft
+    0142-0016-0000
+      • [major] Lot size 14375 sqft is below minimum 20000 sqft
+    0142-0039-0000
+      • [major] Lot size 12632 sqft is below minimum 20000 sqft
+    0142-0037-0000
+      • [critical] Land use 'industrial' not allowed in Business zone
+    ... and 5 more nonconforming parcels
+
+R - Residential
+  Total Parcels: 41
+  Nonconforming Parcels: 22
+  Nonconformity Rate: 53.7%
+
+  Nonconformity Types:
+    - undersized_lot: 17
+    - incompatible_use: 9
+
+  Examples (first 5):
+    0227-0002-0000
+      • [major] Lot size 34412 sqft is below minimum 217800 sqft
+    0265-0004-0000
+      • [major] Lot size 87120 sqft is below minimum 217800 sqft
+    0202-0021-0000
+      • [major] Lot size 102366 sqft is below minimum 217800 sqft
+    0204-0009-0000
+      • [major] Lot size 169884 sqft is below minimum 217800 sqft
+    0296-0005-0000
+      • [major] Lot size 214315 sqft is below minimum 217800 sqft
+      • [critical] Land use 'industrial' not allowed in Residential zone
+    ... and 17 more nonconforming parcels
+
+G2 - General Business 2
+  Total Parcels: 33
+  Nonconforming Parcels: 17
+  Nonconformity Rate: 51.5%
+
+  Nonconformity Types:
+    - undersized_lot: 15
+    - incompatible_use: 2
+
+  Examples (first 5):
+    0218-0039-0000
+      • [major] Lot size 15246 sqft is below minimum 43560 sqft
+    0210-0004-0000
+      • [major] Lot size 8712 sqft is below minimum 43560 sqft
+    0252-0003-0000
+      • [critical] Land use 'industrial' not allowed in General Business 2 zone
+    0253-0004-0000
+      • [critical] Land use 'industrial' not allowed in General Business 2 zone
+    0253-0001-0000
+      • [major] Lot size 40075 sqft is below minimum 43560 sqft
+    ... and 12 more nonconforming parcels
+
+GRC - General Residence C
+  Total Parcels: 288
+  Nonconforming Parcels: 142
+  Nonconformity Rate: 49.3%
+
+  Nonconformity Types:
+    - undersized_lot: 133
+    - incompatible_use: 10
+
+  Examples (first 5):
+    0145-0022-0000
+      • [major] Lot size 1742 sqft is below minimum 3500 sqft
+    0136-0026-0000
+      • [major] Lot size 3485 sqft is below minimum 3500 sqft
+    0136-0027-0000
+      • [major] Lot size 2178 sqft is below minimum 3500 sqft
+    0145-0086-0000
+      • [major] Lot size 3049 sqft is below minimum 3500 sqft
+    0145-0085-0000
+      • [major] Lot size 2178 sqft is below minimum 3500 sqft
+    ... and 137 more nonconforming parcels
+
+NRP - Natural Resource Protection
+  Total Parcels: 55
+  Nonconforming Parcels: 24
+  Nonconformity Rate: 43.6%
+
+  Nonconformity Types:
+    - undersized_lot: 24
+
+  Examples (first 5):
+    0298-0008-0000
+      • [major] Lot size 3485 sqft is below minimum 217800 sqft
+    0296-0001-0000
+      • [major] Lot size 14375 sqft is below minimum 217800 sqft
+    0296-0004-0000
+      • [major] Lot size 4792 sqft is below minimum 217800 sqft
+    0297-001A-0000
+      • [major] Lot size 6534 sqft is below minimum 217800 sqft
+    0296-0006-0000
+      • [major] Lot size 45302 sqft is below minimum 217800 sqft
+    ... and 19 more nonconforming parcels
+
+GB - General Business
+  Total Parcels: 19
+  Nonconforming Parcels: 8
+  Nonconformity Rate: 42.1%
+
+  Nonconformity Types:
+    - undersized_lot: 8
+    - incompatible_use: 5
+
+  Examples (first 5):
+    0174-0013-0000
+      • [major] Lot size 3049 sqft is below minimum 43560 sqft
+    0174-0008-0000
+      • [major] Lot size 11326 sqft is below minimum 43560 sqft
+      • [critical] Single family (1+ units) is prohibited in General Business (Table 10.440)
+    0174-0007-0000
+      • [major] Lot size 9148 sqft is below minimum 43560 sqft
+      • [critical] Single family (1+ units) is prohibited in General Business (Table 10.440)
+    0174-0006-0000
+      • [major] Lot size 7841 sqft is below minimum 43560 sqft
+      • [critical] Single family (1+ units) is prohibited in General Business (Table 10.440)
+    0174-0005-0000
+      • [major] Lot size 6534 sqft is below minimum 43560 sqft
+      • [critical] Single family (1+ units) is prohibited in General Business (Table 10.440)
+    ... and 3 more nonconforming parcels
+
+MRB - Mixed Residential Business
+  Total Parcels: 25
+  Nonconforming Parcels: 9
+  Nonconformity Rate: 36.0%
+
+  Nonconformity Types:
+    - undersized_lot: 6
+    - incompatible_use: 4
+
+  Examples (first 5):
+    0144-0047-0000
+      • [critical] Land use 'industrial' not allowed in Mixed Residential Business zone
+    0139-0008-0000
+      • [major] Lot size 6970 sqft is below minimum 7500 sqft
+      • [critical] Land use 'industrial' not allowed in Mixed Residential Business zone
+    0268-0013-0000
+      • [critical] Apartments, more than 8 units (9+ units) is prohibited in Mixed Residential Business (Table 10.440)
+    0144-0048-0000
+      • [major] Lot size 1307 sqft is below minimum 7500 sqft
+    0201-0024-0000
+      • [major] Lot size 3920 sqft is below minimum 7500 sqft
+    ... and 4 more nonconforming parcels
+
+SRA - Single Residence A
+  Total Parcels: 275
+  Nonconforming Parcels: 90
+  Nonconformity Rate: 32.7%
+
+  Nonconformity Types:
+    - undersized_lot: 89
+    - incompatible_use: 4
+
+  Examples (first 5):
+    0203-0006-0000
+      • [major] Lot size 23958 sqft is below minimum 43560 sqft
+    0203-0003-0000
+      • [major] Lot size 40075 sqft is below minimum 43560 sqft
+      • [critical] Two family (2+ units) is prohibited in Single Residence A (Table 10.440)
+    0282-0004-0000
+      • [major] Lot size 16988 sqft is below minimum 43560 sqft
+    0283-0006-0000
+      • [major] Lot size 18731 sqft is below minimum 43560 sqft
+    0283-0026-0000
+      • [major] Lot size 10019 sqft is below minimum 43560 sqft
+    ... and 85 more nonconforming parcels
+
+I - Industrial
+  Total Parcels: 71
+  Nonconforming Parcels: 23
+  Nonconformity Rate: 32.4%
+
+  Nonconformity Types:
+    - incompatible_use: 21
+    - undersized_lot: 7
+
+  Examples (first 5):
+    0285-0011-000B
+      • [critical] Land use 'commercial' not allowed in Industrial zone
+    0279-0001-0000
+      • [major] Lot size 80586 sqft is below minimum 87120 sqft
+    0267-0013-0000
+      • [critical] Land use 'commercial' not allowed in Industrial zone
+    0173-0009-0000
+      • [critical] Land use 'commercial' not allowed in Industrial zone
+    0279-0002-0000
+      • [critical] Land use 'commercial' not allowed in Industrial zone
+    ... and 18 more nonconforming parcels
+
+ABC - Arts & Business Corridor
+  Total Parcels: 10
+  Nonconforming Parcels: 3
+  Nonconformity Rate: 30.0%
+
+  Nonconformity Types:
+    - incompatible_use: 3
+
+  Examples (first 5):
+    0305-0005-0000
+      • [critical] Land use 'industrial' not allowed in Arts & Business Corridor zone
+    0301-0003-0000
+      • [critical] Land use 'industrial' not allowed in Arts & Business Corridor zone
+    0305-0006-0000
+      • [critical] Land use 'industrial' not allowed in Arts & Business Corridor zone
+
+G1 - General Business 1
+  Total Parcels: 111
+  Nonconforming Parcels: 33
+  Nonconformity Rate: 29.7%
+
+  Nonconformity Types:
+    - undersized_lot: 25
+    - incompatible_use: 8
+
+  Examples (first 5):
+    0245-0004-0000
+      • [major] Lot size 20038 sqft is below minimum 43560 sqft
+    0215-0010-0000
+      • [major] Lot size 24394 sqft is below minimum 43560 sqft
+    0245-0002-0000
+      • [major] Lot size 14375 sqft is below minimum 43560 sqft
+    0244-0005-0000
+      • [major] Lot size 27878 sqft is below minimum 43560 sqft
+    0244-0006-0000
+      • [major] Lot size 29185 sqft is below minimum 43560 sqft
+    ... and 28 more nonconforming parcels
+
+CD4 - Character District 4
+  Total Parcels: 124
+  Nonconforming Parcels: 33
+  Nonconformity Rate: 26.6%
+
+  Nonconformity Types:
+    - incompatible_use: 33
+
+  Examples (first 5):
+    0107-0046-0001
+      • [critical] Single family (1+ units) is prohibited in Character District 4 (Table 10.440)
+    0107-0014-0000
+      • [critical] Single family (1+ units) is prohibited in Character District 4 (Table 10.440)
+    0107-0015-0000
+      • [critical] Single family (1+ units) is prohibited in Character District 4 (Table 10.440)
+    0105-0008-0000
+      • [critical] Single family (water influence) (1+ units) is prohibited in Character District 4 (Table 10.440)
+    0117-0046-0000
+      • [critical] Single family (1+ units) is prohibited in Character District 4 (Table 10.440)
+    ... and 28 more nonconforming parcels
+
+CD4-W - Character District 4 Waterfront
+  Total Parcels: 46
+  Nonconforming Parcels: 11
+  Nonconformity Rate: 23.9%
+
+  Nonconformity Types:
+    - incompatible_use: 11
+
+  Examples (first 5):
+    0155-0004-0000
+      • [critical] Land use 'industrial' not allowed in Character District 4 Waterfront zone
+    0164-0010-0000
+      • [critical] Two family (2+ units) is prohibited in Character District 4 Waterfront (Table 10.440)
+    0164-0009-0000
+      • [critical] Single family (1+ units) is prohibited in Character District 4 Waterfront (Table 10.440)
+    0164-0012-0000
+      • [critical] Land use 'industrial' not allowed in Character District 4 Waterfront zone
+    0163-0002-0000
+      • [critical] Land use 'industrial' not allowed in Character District 4 Waterfront zone
+    ... and 6 more nonconforming parcels
+
+WI - Waterfront Industrial
+  Total Parcels: 6
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 16.7%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0119-0006-0000
+      • [critical] Land use 'commercial' not allowed in Waterfront Industrial zone
+
+Civic - Civic
+  Total Parcels: 10
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 10.0%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0118-0005-0000
+      • [critical] Land use 'commercial' not allowed in Civic zone
+
+TC - Town Center
+  Total Parcels: 17
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 5.9%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0119-0003-0000
+      • [critical] Land use 'industrial' not allowed in Town Center zone
+
+CD4-L2 - Character District 4 Level 2
+  Total Parcels: 54
+  Nonconforming Parcels: 2
+  Nonconformity Rate: 3.7%
+
+  Nonconformity Types:
+    - incompatible_use: 2
+
+  Examples (first 5):
+    0157-0007-0000
+      • [critical] Land use 'industrial' not allowed in Character District 4 Level 2 zone
+    0137-0021-0000
+      • [critical] Land use 'industrial' not allowed in Character District 4 Level 2 zone
+
+CD4-L1 - Character District 4 Level 1
+  Total Parcels: 85
+  Nonconforming Parcels: 3
+  Nonconformity Rate: 3.5%
+
+  Nonconformity Types:
+    - incompatible_use: 3
+
+  Examples (first 5):
+    0125-0014-0000
+      • [critical] Apartments, more than 8 units (9+ units) is prohibited in Character District 4 Level 1 (Table 10.440)
+    0127-0011-0000
+      • [critical] Apartments, more than 8 units (9+ units) is prohibited in Character District 4 Level 1 (Table 10.440)
+    0127-0012-0000
+      • [critical] Apartments, more than 8 units (9+ units) is prohibited in Character District 4 Level 1 (Table 10.440)
+
+M - Municipal
+  Total Parcels: 137
+  Nonconforming Parcels: 2
+  Nonconformity Rate: 1.5%
+
+  Nonconformity Types:
+    - incompatible_use: 2
+
+  Examples (first 5):
+    0162-0019-0000
+      • [critical] Land use 'commercial' not allowed in Municipal zone
+    0116-0001-0000
+      • [critical] Land use 'commercial' not allowed in Municipal zone
+
+CD5 - Character District 5
+  Total Parcels: 92
+  Nonconforming Parcels: 1
+  Nonconformity Rate: 1.1%
+
+  Nonconformity Types:
+    - incompatible_use: 1
+
+  Examples (first 5):
+    0138-0061-0000
+      • [critical] Land use 'industrial' not allowed in Character District 5 zone
+
+================================================================================
+NONCONFORMITY SUMMARY STATISTICS
+================================================================================
+
+Total Undersized Lots: 3,039
+Total Excess Lot Coverage: 0
+Total Uses Not Permitted in District: 302
+Parcels Skipped (missing data): 0
+
+================================================================================
+KEY DIMENSIONAL REQUIREMENTS (from Official Ordinance)
+================================================================================
+
+Residential Zones:
+  R:   Minimum 217,800 sf (5 acres), Max 5% coverage
+  SRA: Minimum 43,560 sf (1 acre), Max 10% coverage
+  SRB: Minimum 15,000 sf, Max 20% coverage
+  GRA: Minimum 7,500 sf, Max 25% coverage
+  GRB: Minimum 5,000 sf, Max 30% coverage
+  GRC: Minimum 3,500 sf, Max 35% coverage
+
+Business Zones:
+  B/WB: Minimum 20,000 sf, Max 30-35% coverage
+  GB/G1/G2: Minimum 43,560 sf (1 acre), Max 30% coverage
+
+Industrial Zones:
+  I/WI: Minimum 87,120 sf (2 acres), Max 50% coverage
+  OR: Minimum 130,680 sf (3 acres), Max 30% coverage
+
+================================================================================
+END OF REPORT
+================================================================================

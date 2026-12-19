@@ -1,12 +1,23 @@
 /**
- * Zoning Violations Checker
+ * Zoning Nonconformity Checker
  *
- * Analyzes parcels for violations of Portsmouth zoning ordinance dimensional
- * requirements and land use restrictions.
+ * Flags parcels that do not meet current Portsmouth zoning ordinance
+ * dimensional requirements or use restrictions.
+ *
+ * Naming note: the code keeps the original "violation" identifiers for
+ * compatibility, but these are nonconformities. Most flagged parcels predate
+ * the current rules and are lawful nonconforming lots, structures or uses
+ * (Article 3 of the ordinance). Reports say "nonconforming", not "violation".
+ *
+ * Residential uses are checked against Table 10.440 by unit count (see
+ * src/zoning/ordinance.ts). Nonresidential uses are checked against the
+ * simplified allowed_uses lists in src/zoning/rules.ts, which are coarse.
  */
 
 import { EnrichedParcel } from '../types/index.js';
 import { ZONING_RULES, classifyLandUse, type LandUseType } from '../zoning/rules.js';
+import { classifyAssessorCode } from '../zoning/assessor-codes.js';
+import { DISTRICT_HOUSING_RULES, residentialUseForUnits } from '../zoning/ordinance.js';
 
 export type ViolationType = 'undersized_lot' | 'excess_lot_coverage' | 'incompatible_use';
 export type ViolationSeverity = 'major' | 'critical';
@@ -70,7 +81,7 @@ export function checkZoningViolations(
     return violations;
   }
 
-  const land_use = classifyLandUse(parcel.land_use_desc || '');
+  const land_use = classifyLandUse(parcel.land_use_desc || '', parcel.land_use_code);
 
   // Check lot size
   if (rules.min_lot_size_sqft !== null) {
@@ -97,7 +108,35 @@ export function checkZoningViolations(
   }
 
   // Check land use compatibility
-  if (rules.allowed_uses.length > 0 && land_use !== 'unknown' && land_use !== 'vacant') {
+  const assessor = classifyAssessorCode(parcel.land_use_code);
+  const housingRules = DISTRICT_HOUSING_RULES[zone];
+  if (assessor.category === 'residential' && assessor.units_min !== undefined && housingRules) {
+    // Residential: Table 10.440 by unit count. Only "N" (prohibited) is flagged;
+    // S and CU uses can be approved, so they are not incompatible.
+    const row = residentialUseForUnits(assessor.units_min);
+    if (housingRules.uses[row] === 'N') {
+      violations.push({
+        type: 'incompatible_use',
+        severity: 'critical',
+        description: `${assessor.label} (${assessor.units_min}+ units) is prohibited in ${rules.name} (Table 10.440)`,
+        current_use: land_use,
+        allowed_uses: rules.allowed_uses,
+      });
+    }
+  } else if (
+    assessor.category !== 'residential' &&
+    assessor.category !== 'condo_unit' &&
+    assessor.category !== 'condo_common' &&
+    rules.allowed_uses.length > 0 &&
+    land_use !== 'unknown' &&
+    land_use !== 'vacant' &&
+    land_use !== 'other' &&
+    land_use !== 'municipal' &&
+    land_use !== 'public' &&
+    land_use !== 'conservation'
+  ) {
+    // Nonresidential: coarse allowed_uses list. Government, exempt and open
+    // land are skipped because the ordinance treats them separately (10.460).
     if (!rules.allowed_uses.includes(land_use)) {
       violations.push({
         type: 'incompatible_use',

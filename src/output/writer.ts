@@ -20,8 +20,8 @@ import type { LoadParcelsResult } from '../parsers/csv-parser.js';
  * Ensure output directory exists
  * Creates the directory if it doesn't exist
  */
-function ensureOutputDirectory(): string {
-  const outputDir = resolve(process.cwd(), 'output');
+function ensureOutputDirectory(dir?: string): string {
+  const outputDir = dir ?? resolve(process.cwd(), 'output');
 
   if (!existsSync(outputDir)) {
     mkdirSync(outputDir, { recursive: true });
@@ -179,7 +179,8 @@ export function writeAllOutputs(
   parcels: EnrichedParcel[],
   errors: APIError[],
   malformedRows: LoadParcelsResult['malformedRows'],
-  summary: EnrichmentSummary
+  summary: EnrichmentSummary,
+  outputDirOverride?: string
 ): void {
   // Critical validation: ensure all rows are accounted for
   // Total = enriched + failed enrichment + malformed CSV rows
@@ -193,7 +194,7 @@ export function writeAllOutputs(
   }
 
   // Ensure output directory exists
-  const outputDir = ensureOutputDirectory();
+  const outputDir = ensureOutputDirectory(outputDirOverride);
 
   console.log('Writing output files...');
 

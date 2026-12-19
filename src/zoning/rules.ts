@@ -5,6 +5,8 @@
  * Tables 10.521 (Residential) and 10.531 (Business/Industrial)
  */
 
+import { classifyAssessorCode } from './assessor-codes.js';
+
 export type LandUseType =
   | 'single_family'
   | 'two_family'
@@ -480,11 +482,62 @@ const LAND_USE_CLASSIFICATIONS: Record<string, LandUseType> = {
 };
 
 /**
- * Classify land use description into standard categories
+ * Map assessor-code categories to the coarse land use types used by the
+ * zone metrics and the legacy use check.
+ */
+function landUseFromAssessorCode(code: string): LandUseType | null {
+  const cls = classifyAssessorCode(code);
+  switch (cls.category) {
+    case 'residential':
+      if (cls.label === 'Manufactured housing park') return 'mobile_home';
+      if (cls.units_min === 1 && cls.units_max === 1) return 'single_family';
+      if (cls.units_min === 2 && cls.units_max === 2) return 'two_family';
+      return 'multi_family';
+    case 'condo_unit':
+    case 'condo_common':
+      return 'multi_family';
+    case 'residential_land':
+      return 'vacant';
+    case 'mixed_use':
+      return 'mixed_use';
+    case 'commercial':
+      return 'commercial';
+    case 'industrial':
+      return 'industrial';
+    case 'utility':
+      return 'other';
+    case 'exempt_public':
+      return 'municipal';
+    case 'exempt_other':
+      return 'public';
+    case 'open_land':
+      return 'conservation';
+    default:
+      return null;
+  }
+}
+
+/**
+ * Classify a parcel's land use into standard categories.
+ *
+ * Prefers the assessor land use code (e.g. "1010", "903C") because the
+ * description text has typos ("MUNICPAL") and variants ("SFR WATERFRONT")
+ * that substring matching misses. Falls back to the description when the
+ * code is missing or not a Portsmouth assessor code.
+ *
  * @param landUseDesc - Land use description string from parcel data
+ * @param landUseCode - Assessor land use code, if known
  * @returns Standardized land use type
  */
-export function classifyLandUse(landUseDesc: string | null | undefined): LandUseType {
+export function classifyLandUse(
+  landUseDesc: string | null | undefined,
+  landUseCode?: string | null
+): LandUseType {
+  if (landUseCode && /^\d{3,4}[A-Z]?$/i.test(landUseCode.trim()) && landUseCode.trim().length >= 4) {
+    const fromCode = landUseFromAssessorCode(landUseCode);
+    if (fromCode) return fromCode;
+  }
+
   if (!landUseDesc) {
     return 'unknown';
   }
