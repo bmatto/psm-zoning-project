@@ -8,12 +8,14 @@
   },
   "scripts": {
     "analyze": "tsx src/analyze.ts",
-    "report": "tsx src/generate-reports.ts",
+    "report": "tsx src/generate-reports.ts --violations-only && tsx src/generate-housing-report.ts",
     "report:infrastructure": "tsx src/generate-reports.ts --infrastructure-only",
     "report:violations": "tsx src/generate-reports.ts --violations-only",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "report:housing": "tsx src/generate-housing-report.ts",
+    "report:all": "tsx src/generate-reports.ts && tsx src/generate-housing-report.ts"
   },
   "keywords": [
     "zoning",

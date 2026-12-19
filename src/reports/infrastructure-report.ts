@@ -21,8 +21,13 @@ export function generateInfrastructureReport(
   lines.push('PORTSMOUTH INFRASTRUCTURE BURDEN & FISCAL SUSTAINABILITY ANALYSIS');
   lines.push('='.repeat(80));
   lines.push('');
-  lines.push('This analysis examines the relationship between zoning density, tax revenue,');
-  lines.push('and estimated municipal service costs.');
+  lines.push('WARNING: NOT CITABLE. Infrastructure cost is an assumption (district minimum');
+  lines.push('frontage x $500 per foot), not measured road, pipe or service cost. "Revenue"');
+  lines.push('figures are assessed value, not tax revenue. Treat every ratio below as');
+  lines.push('illustrative only. For citable results see output/housing/Housing_Conformity.md.');
+  lines.push('');
+  lines.push('This analysis examines the relationship between zoning density, assessed value,');
+  lines.push('and assumed infrastructure costs.');
   lines.push('');
   lines.push('KEY CONCEPT: Lower-density zones require MORE infrastructure per household');
   lines.push('(roads, utilities, emergency services) but generate LESS tax revenue per acre.');
@@ -66,7 +71,7 @@ export function generateInfrastructureReport(
     }
 
     lines.push('');
-    lines.push('Tax Revenue:');
+    lines.push('Assessed Value (not tax revenue):');
     lines.push(`  Revenue per Parcel: $${data.revenue_per_parcel.toLocaleString()}`);
     lines.push(`  Revenue per Acre: $${data.revenue_per_acre.toLocaleString()}`);
     lines.push(`  Total Zone Revenue: $${data.total_value.toLocaleString()}`);

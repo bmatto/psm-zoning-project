@@ -65,7 +65,7 @@ describe('EnrichmentPipeline', () => {
       lndUseDesc: 'Single Family',
       totalValue: 500000,
       landValue: 200000,
-      parcelArea: 10000,
+      parcelArea: 0.25, // Map Geo returns acres
       ownerName: 'John Doe',
       account: `ACC-${parcelId}`,
     },
@@ -97,7 +97,7 @@ describe('EnrichmentPipeline', () => {
     expect(enriched.land_use_code).toBe('101');
     expect(enriched.total_value).toBe(500000);
     expect(enriched.land_value).toBe(200000);
-    expect(enriched.parcel_area_sqft).toBe(10000);
+    expect(enriched.parcel_area_sqft).toBeCloseTo(10890);
 
     // Building data not available without VGSI
     expect(enriched.building_footprint_sqft).toBe(0);
@@ -235,7 +235,7 @@ describe('EnrichmentPipeline', () => {
     // API sometimes returns strings with commas
     mapGeoResponse.data.totalValue = '500,000';
     mapGeoResponse.data.landValue = '200,000';
-    mapGeoResponse.data.parcelArea = '10,000';
+    mapGeoResponse.data.parcelArea = '0.25';
 
     mockMapGeoClient.fetchParcelData = vi.fn().mockResolvedValue(mapGeoResponse);
 
@@ -246,7 +246,7 @@ describe('EnrichmentPipeline', () => {
     const enriched = result.parcels[0]!;
     expect(enriched.total_value).toBe(500000);
     expect(enriched.land_value).toBe(200000);
-    expect(enriched.parcel_area_sqft).toBe(10000);
+    expect(enriched.parcel_area_sqft).toBeCloseTo(10890);
   });
 
   it('should set building data to defaults when VGSI is not integrated', async () => {

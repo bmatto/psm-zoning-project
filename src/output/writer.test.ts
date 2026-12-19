@@ -214,21 +214,17 @@ describe('Output Writer', () => {
 
       // Mock the output directory to use test directory
       // We'll need to create output/ in the current directory
-      const realOutputDir = resolve(process.cwd(), 'output');
-      if (existsSync(realOutputDir)) {
-        rmSync(realOutputDir, { recursive: true });
-      }
+      // Use a scratch directory; never touch the real output/ (it holds results)
+      const realOutputDir = resolve(TEST_OUTPUT_DIR, 'all-outputs');
 
       const malformedRows: never[] = [];
-      writeAllOutputs(parcels, errors, malformedRows, summary);
+      writeAllOutputs(parcels, errors, malformedRows, summary, realOutputDir);
 
       // Check all three files exist
       expect(existsSync(resolve(realOutputDir, 'portsmouth_properties_full.json'))).toBe(true);
       expect(existsSync(resolve(realOutputDir, 'enrichment_errors.json'))).toBe(true);
       expect(existsSync(resolve(realOutputDir, 'analysis_summary.json'))).toBe(true);
 
-      // Cleanup
-      rmSync(realOutputDir, { recursive: true });
     });
 
     it('validates output count matches input count', () => {
@@ -269,10 +265,8 @@ describe('Output Writer', () => {
     });
 
     it('creates output directory if it does not exist', () => {
-      const outputDir = resolve(process.cwd(), 'output');
-      if (existsSync(outputDir)) {
-        rmSync(outputDir, { recursive: true });
-      }
+      const outputDir = resolve(TEST_OUTPUT_DIR, 'new-dir');
+      expect(existsSync(outputDir)).toBe(false);
 
       const parcels: EnrichedParcel[] = [];
       const errors: APIError[] = [];
@@ -286,12 +280,9 @@ describe('Output Writer', () => {
         timestamp: new Date().toISOString(),
       };
 
-      writeAllOutputs(parcels, errors, malformedRows, summary);
+      writeAllOutputs(parcels, errors, malformedRows, summary, outputDir);
 
       expect(existsSync(outputDir)).toBe(true);
-
-      // Cleanup
-      rmSync(outputDir, { recursive: true });
     });
   });
 });

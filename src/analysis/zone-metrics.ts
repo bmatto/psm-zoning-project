@@ -68,7 +68,7 @@ export function calculateZoneMetrics(parcels: EnrichedParcel[]): ZoneMetrics {
     data.totalValue += value;
     data.parcelCount += 1;
 
-    const landUse = classifyLandUse(parcel.land_use_desc);
+    const landUse = classifyLandUse(parcel.land_use_desc, parcel.land_use_code);
     data.landUseCounts.set(landUse, (data.landUseCounts.get(landUse) || 0) + 1);
   }
 

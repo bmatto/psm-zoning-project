@@ -71,7 +71,7 @@ export function generateComprehensiveReport(
   // Tax Revenue
   lines.push('');
   lines.push('='.repeat(80));
-  lines.push('TAX REVENUE ANALYSIS BY ZONE');
+  lines.push('ASSESSED VALUE BY ZONE (assessed value, not tax revenue)');
   lines.push('='.repeat(80));
 
   const sortedByValue = Object.entries(zoneMetrics.zones).sort(
@@ -84,7 +84,7 @@ export function generateComprehensiveReport(
     lines.push(`${zone} - ${zoneName}`);
     lines.push(`  Total Value: $${data.totalValue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`);
     lines.push(
-      `  Revenue Density: $${data.revenueDensity.toLocaleString(undefined, { maximumFractionDigits: 0 })}/acre`
+      `  Assessed Value per Acre: $${data.revenueDensity.toLocaleString(undefined, { maximumFractionDigits: 0 })}/acre`
     );
     lines.push(`  Parcels: ${data.parcelCount.toLocaleString()}`);
   }
@@ -92,21 +92,21 @@ export function generateComprehensiveReport(
   if (zoneMetrics.mostRevenueDenseZone) {
     lines.push('');
     lines.push('─'.repeat(80));
-    lines.push('MOST REVENUE-DENSE ZONE');
+    lines.push('HIGHEST ASSESSED VALUE PER ACRE');
     lines.push('─'.repeat(80));
     lines.push(`Zone: ${zoneMetrics.mostRevenueDenseZone.zone}`);
     lines.push(
-      `Revenue per Acre: $${zoneMetrics.mostRevenueDenseZone.revenueDensity.toLocaleString(undefined, { maximumFractionDigits: 0 })}`
+      `Assessed Value per Acre: $${zoneMetrics.mostRevenueDenseZone.revenueDensity.toLocaleString(undefined, { maximumFractionDigits: 0 })}`
     );
   }
 
   // Violations
   lines.push('');
   lines.push('='.repeat(80));
-  lines.push('ZONING VIOLATIONS ANALYSIS');
+  lines.push('ZONING NONCONFORMITY ANALYSIS (nonconforming is not illegal; most predate current rules)');
   lines.push('='.repeat(80));
-  lines.push(`Total Violations Found: ${violationsAnalysis.total_violations.toLocaleString()}`);
-  lines.push(`Total Parcels with Violations: ${violationsAnalysis.total_parcels_with_violations.toLocaleString()}`);
+  lines.push(`Total Nonconformities Found: ${violationsAnalysis.total_violations.toLocaleString()}`);
+  lines.push(`Total Nonconforming Parcels: ${violationsAnalysis.total_parcels_with_violations.toLocaleString()}`);
   lines.push('');
   lines.push('NOTE: This analysis uses zoning requirements from the official');
   lines.push('Portsmouth Zoning Ordinance (May 5, 2025 amendments).');
@@ -133,11 +133,11 @@ export function generateComprehensiveReport(
     lines.push('');
     lines.push(`${zone} - ${zoneName}`);
     lines.push(`  Total Parcels: ${totalParcels.toLocaleString()}`);
-    lines.push(`  Parcels with Violations: ${data.parcels_with_violations.length.toLocaleString()}`);
-    lines.push(`  Violation Rate: ${violationRate.toFixed(1)}%`);
+    lines.push(`  Nonconforming Parcels: ${data.parcels_with_violations.length.toLocaleString()}`);
+    lines.push(`  Nonconformity Rate: ${violationRate.toFixed(1)}%`);
 
     lines.push('');
-    lines.push('  Violation Types:');
+    lines.push('  Nonconformity Types:');
     const violationTypes = [
       { type: 'undersized_lot', count: data.undersized_lot_count },
       { type: 'excess_lot_coverage', count: data.excess_coverage_count },
@@ -166,7 +166,7 @@ export function generateComprehensiveReport(
       }
 
       if (data.parcels_with_violations.length > 5) {
-        lines.push(`    ... and ${data.parcels_with_violations.length - 5} more parcels with violations`);
+        lines.push(`    ... and ${data.parcels_with_violations.length - 5} more nonconforming parcels`);
       }
     }
   }
@@ -174,7 +174,7 @@ export function generateComprehensiveReport(
   // Summary statistics
   lines.push('');
   lines.push('='.repeat(80));
-  lines.push('VIOLATION SUMMARY STATISTICS');
+  lines.push('NONCONFORMITY SUMMARY STATISTICS');
   lines.push('='.repeat(80));
   lines.push('');
   lines.push(`Total Undersized Lots: ${violationsAnalysis.violation_type_summary.undersized_lot.toLocaleString()}`);
@@ -182,7 +182,7 @@ export function generateComprehensiveReport(
     `Total Excess Lot Coverage: ${violationsAnalysis.violation_type_summary.excess_lot_coverage.toLocaleString()}`
   );
   lines.push(
-    `Total Incompatible Land Uses: ${violationsAnalysis.violation_type_summary.incompatible_use.toLocaleString()}`
+    `Total Uses Not Permitted in District: ${violationsAnalysis.violation_type_summary.incompatible_use.toLocaleString()}`
   );
   lines.push(`Parcels Skipped (missing data): ${violationsAnalysis.skipped_parcels.toLocaleString()}`);
 

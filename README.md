@@ -58,6 +58,36 @@ Reports are generated from the enriched data in `output/portsmouth_properties_fu
 - `Portsmouth_Infrastructure_Burden_[timestamp].txt` - Infrastructure burden and fiscal sustainability analysis
 - `infrastructure_metrics.json` - Structured infrastructure metrics
 
+### Housing conformity (the citable report)
+
+```bash
+npm run report:housing
+```
+
+Answers one question per existing home: could it be built by right today?
+It checks the unit count against Table 10.440 and the lot against minimum
+lot area and lot area per dwelling unit (10.521, 10.531, Articles 5A and 5B).
+Rules live in `src/zoning/ordinance.ts`, each with its section number.
+Lot areas come from the State GIS polygons in `Portsmouth_Parcels.csv`.
+
+Writes to `output/housing/`:
+- `Housing_Conformity.md` - citywide and by-district tables, method, limits
+- `housing_conformity.json` - the same numbers as data
+- `housing_conformity_parcels.csv` - one row per home, for maps and spot checks
+
+Counts are floors: unit counts are lower bounds and frontage, setbacks,
+coverage and parking are not checked.
+
+### Known gaps
+
+- Building footprint is 0 for every parcel: VGSI data was never merged into
+  the pipeline, so the lot coverage check does not run.
+- The infrastructure/fiscal report rests on assumed frontage x $500/ft. It
+  is labeled not citable.
+- Most condo units are not in the data (264 records), so unit totals
+  undercount housing.
+- 42 parcels failed Map Geo fetches (HTTP 401/404) on the Feb 18, 2026 run.
+
 ### Run Tests
 
 ```bash
