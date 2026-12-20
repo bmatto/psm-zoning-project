@@ -15,7 +15,8 @@
     "test:ui": "vitest --ui",
     "typecheck": "tsc --noEmit",
     "report:housing": "tsx src/generate-housing-report.ts",
-    "report:all": "tsx src/generate-reports.ts && tsx src/generate-housing-report.ts"
+    "report:all": "tsx src/generate-reports.ts && tsx src/generate-housing-report.ts",
+    "web:data": "tsx src/generate-web-data.ts"
   },
   "keywords": [
     "zoning",
