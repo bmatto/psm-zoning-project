@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/analysis/zoning/", "destination": "/index.html" },
+    { "source": "/analysis/zoning/(.+)", "destination": "/$1" }
+  ],
+  "redirects": [
+    { "source": "/", "destination": "/analysis/zoning/", "permanent": false },
+    { "source": "/analysis/zoning", "destination": "/analysis/zoning/", "permanent": false }
+  ]
+}

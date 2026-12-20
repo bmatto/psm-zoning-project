@@ -142,6 +142,17 @@ zoning-project/
 └── vitest.config.ts            # Test configuration
 ```
 
+## Dashboard (web/)
+
+A static React/Vite dashboard for the housing conformity results, served at
+https://portsmouth.byronmatto.com/analysis/zoning/ through a rewrite from the civic site.
+
+- Data: `npm run report:housing && npm run web:data` writes `web/src/data/`. That output is
+  committed so the dashboard builds without the raw inputs.
+- Local: `cd web && npm install && npm run dev`, then open http://localhost:5173/analysis/zoning/
+- Deploy: its own Vercel project with Root Directory `web`. The Vite base is `/analysis/zoning/`,
+  and `web/vercel.json` maps that prefix back to `dist/` on the project's own domain.
+
 ## Data Sources
 
 ### 1. Portsmouth_Parcels.csv
