@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Follow the civic site's saved Light/Dark choice (same origin, so same localStorage). -->
+    <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
     <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#3F5A48" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#24342A" media="(prefers-color-scheme: dark)" />
     <title>Portsmouth Zoning Analysis · City Analysis</title>
     <meta name="description" content="Portsmouth, NH residential parcels checked against the zoning ordinance: which existing homes could be built by right today." />
     <link rel="canonical" href="https://portsmouth.byronmatto.com/analysis/zoning/" />

@@ -1,5 +1,7 @@
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 :root {
-  color-scheme: light dark;
   --bg: light-dark(#F1E9D8, #151413);
   --panel: light-dark(#F7F1E3, #1F1E1B);
   --fg: light-dark(#23271F, #ECE4D2);
